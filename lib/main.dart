@@ -6,9 +6,9 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   await SupabaseService().initialize(
-    url: 'https://pythnnobfihewryacekg.supabase.co',
-    anonKey: 'sb_publishable_23O_ni_oZb6MbgcSCUeN-w_hFzw4cvk',
-  );
+  url: const String.fromEnvironment('SUPABASE_URL'),
+  anonKey: const String.fromEnvironment('SUPABASE_ANON_KEY'),
+);
 
   runApp(const StudyShelfApp());
 }
